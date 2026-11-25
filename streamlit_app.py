@@ -9,14 +9,13 @@ PROJECT_TITLE = 'IOT BASED THREE PHASE MOTOR PROTECTION AND MONITORING SYSTEM'
 STUDENTS = (
     ('STEPHEN ATTUAH', 'STUBTECH232817'),
     ('AWUAKYE BISMAR', 'STUBTECH 232819'),
-    ('Mantey Collins', r'STUBTECH 232848 L\Cpl'),
     ('Shaibu Muniru', 'STUBTECH232791'),
 )
 
 st.set_page_config(page_title=PROJECT_TITLE,page_icon=':material/electric_bolt:',layout='wide')
 st.title(f':blue[{PROJECT_TITLE}]',text_alignment='center')
 st.caption('PROJECT STUDENTS',text_alignment='center')
-for column, (name, registration) in zip(st.columns(4,border=True), STUDENTS):
+for column, (name, registration) in zip(st.columns(3,border=True), STUDENTS):
     with column:
         st.markdown(f'**{name}**',text_alignment='center')
         st.caption(registration,text_alignment='center')
