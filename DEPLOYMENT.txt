@@ -1,0 +1,33 @@
+STREAMLIT COMMUNITY CLOUD DEPLOYMENT
+
+Repository files: streamlit_app.py, iot_gateway.py, requirements.txt,
+.streamlit/config.toml, .gitignore, secrets.example.toml and this file.
+Main file: streamlit_app.py
+Python version: 3.13 (matches the tested local environment).
+
+The import from iot_gateway.py supplies the Firebase read client only. Its
+uploader and Telegram loop do not execute when the dashboard imports it.
+No MATLAB installation is needed on the hosting server or viewers computers.
+
+In Streamlit Advanced settings -> Secrets, set these five root fields using
+the VIEWER account:
+DASHBOARD_PASSWORD
+FIREBASE_DATABASE_URL
+FIREBASE_API_KEY
+FIREBASE_EMAIL
+FIREBASE_PASSWORD
+Use your existing local .streamlit/secrets.toml for the values. Paste them into
+the hosting service's Secrets field only. Do not upload that real file to GitHub.
+The included secrets.example.toml contains placeholders, not account passwords.
+
+Keep the application password gate enabled. Streamlit supplies an HTTPS URL
+ending in .streamlit.app. Share that address and the dashboard sign-in password
+with your intended viewers. They do not need a Firebase account.
+
+For LIVE readings, keep the source laptop online with START_PROJECT.cmd running,
+IoT export enabled, and the Simulink simulation running. The hosted dashboard
+reads /motors/motor1 from the existing Firebase database. If acquisition stops,
+the dashboard labels retained readings as stale.
+
+This hosting folder excludes the MATLAB model, local launcher settings,
+account passwords, virtual environments and actual telemetry/event files.
