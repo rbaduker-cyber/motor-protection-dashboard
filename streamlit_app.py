@@ -8,8 +8,8 @@ from iot_gateway import Firebase
 PROJECT_TITLE = 'IOT BASED THREE PHASE MOTOR PROTECTION AND MONITORING SYSTEM'
 STUDENTS = (
     ('STEPHEN ATTUAH', 'STUBTECH232817'),
-    ('AWUAKYE BISMAR', 'STUBTECH 232819'),
-    ('Shaibu Muniru', 'STUBTECH232791'),
+    ('AWUAKYE BISMARK', 'STUBTECH 232819'),
+    ('SHAIBU MUNIRU', 'STUBTECH232791'),
 )
 
 st.set_page_config(page_title=PROJECT_TITLE,page_icon=':material/electric_bolt:',layout='wide')
